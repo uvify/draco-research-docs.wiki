@@ -30,6 +30,7 @@ The included FrySky i6S transmitter and FS-IA6B receiver come pre-bound from the
 ![](https://github.com/uvify/draco-research-docs/raw/master/Documents/mode-setting.jpg)
 
 # Setup – “FLY MODE”
+Fly mode is for setting channel 5 according to switch position, and it displays word up to 6-characters to indicate mode.
 
 1. From Home Screen, press “FLY MODE”
 2. Setup “Manual Mode” as pictured: (make sure position SWC to TOP position)
