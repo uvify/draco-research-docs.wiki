@@ -27,5 +27,19 @@ The included FrySky i6S transmitter and FS-IA6B receiver come pre-bound from the
 2. Select M2 as pictured
 3. Select back button
 4. Select back button to return to Home Screen
+![](https://github.com/uvify/draco-research-docs/raw/master/Documents/mode-setting.jpg)
 
-![](https://raw.githubusercontent.com/uvify/draco-research-docs/master/FrySky_i6S.jpg)
+# Setup – “FLY MODE”
+1. From Home Screen, press “FLY MODE”
+2. Setup “Manual Mode” as pictured:
+
+![](https://github.com/uvify/draco-research-docs/raw/master/Documents/flymode1.jpg)
+
+3. Flip SWB to the CENTER position
+4. Setup “Altitude hold mode” as pictured
+
+![](https://github.com/uvify/draco-research-docs/raw/master/Documents/flymode2.jpg)
+
+5. Flip SWB to the LOWER position
+6. Setup “Position hold mode” as pictured
+![](https://github.com/uvify/draco-research-docs/raw/master/Documents/flymode3.jpg)
