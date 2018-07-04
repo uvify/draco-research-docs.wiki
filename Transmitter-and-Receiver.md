@@ -23,12 +23,9 @@ The included FrySky i6S transmitter and FS-IA6B receiver come pre-bound from the
 5. Select back button
 
 # Setup – Sticks Mode
+1. Under the “SYSTEM” tab, select “Sticks Mode”
+2. Select M2 as pictured
+3. Select back button
+4. Select back button to return to Home Screen
 
-    5.1. Under the “SYSTEM” tab, select “Sticks Mode”
-
-    5.2. Select M1 as pictured
-
-    5.3. Select back button
-
-    5.4. Select back button to return to Home Screen
-
+![](https://raw.githubusercontent.com/uvify/draco-research-docs/master/FrySky_i6S.jpg)
