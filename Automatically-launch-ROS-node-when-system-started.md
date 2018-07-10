@@ -4,4 +4,7 @@ $ sudo apt-get install ros-kinetic-robot-upstart
 
 $ rospack profile
 
+Create a file called something like 66-tty.rules in /etc/udev/rules.d. Add the line:
+`KERNEL=="ttyUSB*",MODE="0666"`
+
 $ rosrun robot_upstart install mavros/launch/px4.launch
